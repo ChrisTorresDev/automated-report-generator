@@ -1,0 +1,26 @@
+# Email configuration with credentials
+email_config.json
+
+# Output files
+output/*.pdf
+output/*.png
+
+# Log files
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

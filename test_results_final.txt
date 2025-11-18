@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.0.1, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/2021m1pro/upwork-lead-gen/portfolio-1-report-generator
+plugins: cov-7.0.0
+collecting ... collected 29 items
+
+tests/test_chart_regression.py::TestChartRegression::test_revenue_by_region_chart PASSED [  3%]
+tests/test_chart_regression.py::TestChartRegression::test_revenue_by_product_chart PASSED [  6%]
+tests/test_chart_regression.py::TestChartRegression::test_daily_trend_chart PASSED [ 10%]
+tests/test_chart_regression.py::TestChartQuality::test_charts_are_high_resolution PASSED [ 13%]
+tests/test_chart_regression.py::TestChartQuality::test_chart_files_have_reasonable_size PASSED [ 17%]
+tests/test_data_aggregator.py::TestDataAggregatorLoadCSV::test_load_valid_sales_data PASSED [ 20%]
+tests/test_data_aggregator.py::TestDataAggregatorLoadCSV::test_file_not_found PASSED [ 24%]
+tests/test_data_aggregator.py::TestDataAggregatorAggregateSales::test_complete_sales_data PASSED [ 27%]
+tests/test_data_aggregator.py::TestDataAggregatorAggregateSales::test_missing_sales_file PASSED [ 31%]
+tests/test_data_aggregator.py::TestDataAggregatorAggregateSales::test_sales_data_missing_revenue_column PASSED [ 34%]
+tests/test_data_aggregator.py::TestDataAggregatorAggregateCustomer::test_customer_data_date_column_required PASSED [ 37%]
+tests/test_data_validator.py::TestDataValidatorValidateCSV::test_valid_csv_returns_true PASSED [ 41%]
+tests/test_data_validator.py::TestDataValidatorValidateCSV::test_nonexistent_file_returns_false PASSED [ 44%]
+tests/test_data_validator.py::TestDataValidatorValidateDataFrame::test_valid_dataframe_with_required_cols PASSED [ 48%]
+tests/test_data_validator.py::TestDataValidatorValidateDataFrame::test_dataframe_missing_required_column PASSED [ 51%]
+tests/test_data_validator.py::TestDataValidatorValidateDataFrame::test_empty_dataframe PASSED [ 55%]
+tests/test_data_validator.py::TestDataValidatorCleanDataFrame::test_remove_completely_empty_rows PASSED [ 58%]
+tests/test_data_validator.py::TestDataValidatorCleanDataFrame::test_strip_whitespace_from_strings PASSED [ 62%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_numeric_column_valid PASSED [ 65%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_numeric_column_invalid PASSED [ 68%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_date_column_valid PASSED [ 72%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_date_column_invalid PASSED [ 75%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_categorical_column_valid PASSED [ 79%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_categorical_column_unexpected_values PASSED [ 82%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_normalize_categorical_column_lowercase PASSED [ 86%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_column_range_valid PASSED [ 89%]
+tests/test_data_validator.py::TestDataValidatorHelpers::test_validate_column_range_out_of_bounds PASSED [ 93%]
+tests/test_integration.py::TestGenerateReportE2E::test_complete_happy_path PASSED [ 96%]
+tests/test_integration.py::TestGenerateReportE2E::test_missing_sales_data_csv_aborts PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.5-final-0 _______________
+
+Name                  Stmts   Miss  Cover
+-----------------------------------------
+report_generator.py     498    153    69%
+-----------------------------------------
+TOTAL                   498    153    69%
+============================== 29 passed in 1.97s ==============================

@@ -1,0 +1,13 @@
+product,warehouse,stock_level,reorder_point,status
+Widget A,North Warehouse,245,100,OK
+Widget A,South Warehouse,89,100,LOW
+Widget B,North Warehouse,312,150,OK
+Widget B,South Warehouse,178,150,OK
+Widget C,North Warehouse,67,100,LOW
+Widget C,South Warehouse,156,100,OK
+Widget A,East Warehouse,423,100,OK
+Widget B,East Warehouse,201,150,OK
+Widget C,East Warehouse,98,100,OK
+Widget A,West Warehouse,334,100,OK
+Widget B,West Warehouse,145,150,OK
+Widget C,West Warehouse,72,100,LOW

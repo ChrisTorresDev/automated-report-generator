@@ -1,0 +1,21 @@
+date,region,product,quantity,revenue
+2024-01-01,North,Widget A,45,2250.00
+2024-01-01,South,Widget B,32,1920.00
+2024-01-01,East,Widget A,28,1400.00
+2024-01-01,West,Widget C,51,3060.00
+2024-01-02,North,Widget B,38,2280.00
+2024-01-02,South,Widget A,42,2100.00
+2024-01-02,East,Widget C,35,2100.00
+2024-01-02,West,Widget A,29,1450.00
+2024-01-03,North,Widget C,47,2820.00
+2024-01-03,South,Widget B,41,2460.00
+2024-01-03,East,Widget A,33,1650.00
+2024-01-03,West,Widget B,44,2640.00
+2024-01-04,North,Widget A,52,2600.00
+2024-01-04,South,Widget C,39,2340.00
+2024-01-04,East,Widget B,36,2160.00
+2024-01-04,West,Widget A,48,2400.00
+2024-01-05,North,Widget B,43,2580.00
+2024-01-05,South,Widget A,37,1850.00
+2024-01-05,East,Widget C,40,2400.00
+2024-01-05,West,Widget B,34,2040.00
